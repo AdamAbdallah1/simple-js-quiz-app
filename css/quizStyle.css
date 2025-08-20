@@ -9,3 +9,59 @@ header {
     justify-content: center;
     padding: 20px;
 }
+
+body {
+    background-color: #F9FAFB;
+    font-family: 'Poppins', sans-serif;
+}
+
+.quiz-container {
+    display: flex;
+    margin-top: 10%;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+
+.question {
+    font-size: 20px;
+}
+
+.options {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.option-btn {
+    background-color: #3B82F6;
+    color: white;
+    padding: 10px;
+    border: none;
+    border-radius: 10px;
+
+}
+
+.next-btn {
+    border: 1px solid black;
+    color: black;
+    padding: 10px;
+    width: 135px;
+    border-radius: 10px;
+}
+
+@media (max-width: 580px) {
+
+    .quiz-container {
+        flex-wrap: wrap;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .question {
+        font-size: 15px;
+        text-align: center;
+    }
+}   
